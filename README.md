@@ -3,7 +3,7 @@
 AI engineer building LLM agents and the evaluation and data infrastructure that tells you whether they work.
 
 - **Education:** Master of Professional Studies in Applied AI @ Northeastern University (Dec 2026), Lead Teaching Assistant for AAI 5004 and ARTG 6460
-- **Experience:** AI Engineer Intern @ Staples (multi-turn LangGraph agent for agentic e-commerce) and Software/AI Developer @ Cognida.ai (anomaly detection over health insurance claims)
+- **Experience:** previously AI Engineer Intern @ Staples (multi-turn LangGraph agent for agentic e-commerce) and Software/AI Developer @ Cognida.ai (anomaly detection over health insurance claims)
 - **Focus:** agents, evals, RAG, ML data pipelines
 - **Open to:** full-time AI Engineer / Software Engineer roles from January 2027
 
