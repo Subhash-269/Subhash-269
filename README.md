@@ -1,32 +1,24 @@
-### Hi, I'm Neel
-
-AI gives convincing answers that are not always true. I build LLM agents and the evaluation and data infrastructure around them, so you can see where an answer came from, which data it used, and whether it holds up.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img alt="Hi, I'm Neel. I build LLM agents, and the evals and data that show where an answer came from." src="assets/banner-light.svg" width="100%">
+</picture>
 
 - **Education:** Master of Professional Studies in Applied AI, Northeastern University (Dec 2026) · Lead Teaching Assistant for AAI 5004 and ARTG 6460
 - **Open to:** full-time AI Engineer / Software Engineer roles from January 2027
 
 ## How I got here
 
-```mermaid
-timeline
-    2022 : Cognida.ai
-         : Anomaly detection over millions of health insurance claims
-    2024 : Northeastern University
-         : MPS in Applied AI
-    2026 : Staples
-         : Multi-turn LangGraph agent and its evaluation
-         : Lead Teaching Assistant
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/journey-dark.svg">
+  <img alt="2022 Cognida.ai, 2024 Northeastern, 2026 Staples and Lead Teaching Assistant, open to full-time roles from January 2027" src="assets/journey-light.svg" width="100%">
+</picture>
 
 ## How I build
 
-```mermaid
-flowchart LR
-    A[Simple working core] --> B[Evaluate on real cases]
-    B --> C[Trace each answer to its data]
-    C --> D[Build the next feature on top]
-    D --> B
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/loop-dark.svg">
+  <img alt="Simple working core, evaluate on real cases, trace each answer to its data, build the next feature on top, then round again" src="assets/loop-light.svg" width="100%">
+</picture>
 
 ## Each project answers one question
 
