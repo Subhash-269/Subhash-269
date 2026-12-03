@@ -3,7 +3,7 @@
   <img alt="Hi, I'm Neel. I build LLM agents, and the evals and data that show where an answer came from." src="assets/banner-light.svg" width="100%">
 </picture>
 
-- **Education:** Master of Professional Studies in Applied AI, Northeastern University (Dec 2026) · Lead Teaching Assistant for AAI 5004 and ARTG 6460
+- **Education:** Master's in Applied AI, Northeastern University (Dec 2026) · Lead Teaching Assistant for AAI 5004 and ARTG 6460
 - **Open to:** full-time AI Engineer / Software Engineer roles from January 2027
 
 ## How I got here
