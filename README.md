@@ -4,6 +4,7 @@
 </picture>
 
 - **Education:** Master's in Applied AI, Northeastern University (Dec 2026) · Lead Teaching Assistant for AAI 5004 and ARTG 6460
+- **Experience:** 3+ years across Cognida.ai and Staples
 - **Open to:** full-time AI Engineer / Software Engineer roles from January 2027
 
 ## How I got here
